@@ -11,6 +11,7 @@ them in apps instead of shelling out**.
 - [Android](Android) — SwiftPorts cross-compiles its SDK libraries for Android and runs their test suites on an x86_64 emulator, via skiptools/swift-android-action@v2 (Swift 6.3.2, NDK targeting API 28+).
 - [GitHub](GitHub) — Pure-Swift port of cli/cli (gh).
 - [GitLab](GitLab) — Pure-Swift port of gitlab-org/cli (glab).
+- [Lint](Lint) — SwiftLint config is .swiftlint.yml (copied from GitKit), pinned by .swiftlint-version.
 - [OAuthAppSetup](OAuthAppSetup) — gh auth login runs the OAuth device flow against GitHub.
 - [SSH](SSH) — In-process, OpenSSH-compatible SSH client on mainline apple/swift-nio-ssh.
 - [SwiftGit](SwiftGit) — In-process git client backed by libgit2 1.9.x via the ibrahimcetin/libgit2 SwiftPM package.

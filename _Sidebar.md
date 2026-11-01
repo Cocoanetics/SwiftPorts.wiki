@@ -6,6 +6,7 @@
 - [Android](Android)
 - [GitHub](GitHub)
 - [GitLab](GitLab)
+- [Lint](Lint)
 - [OAuthAppSetup](OAuthAppSetup)
 - [SSH](SSH)
 - [SwiftGit](SwiftGit)
