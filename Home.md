@@ -13,7 +13,7 @@ them in apps instead of shelling out**.
 - [GitLab](GitLab) — Pure-Swift port of gitlab-org/cli (glab).
 - [Lint](Lint) — SwiftLint config is .swiftlint.yml (copied from GitKit), pinned by .swiftlint-version.
 - [OAuthAppSetup](OAuthAppSetup) — gh auth login runs the OAuth device flow against GitHub.
-- [SSH](SSH) — In-process, OpenSSH-compatible SSH client on mainline apple/swift-nio-ssh.
+- [SSH](SSH) — SSHKeygenCommand and the ssh-keygen executable implement Ed25519 and ECDSA (P-256/384/521) key generation, -y public-key extraction, -l SHA256 fingerprints, and -Y sign, verify, find-principals and…
 - [SwiftGit](SwiftGit) — In-process git client backed by libgit2 1.9.x via the ibrahimcetin/libgit2 SwiftPM package.
 - [Windows](Windows) — SwiftPorts compiles a subset of its targets on Windows (Swift 6.4.2, MSVC toolchain via SwiftyLab/setup-swift).
 
