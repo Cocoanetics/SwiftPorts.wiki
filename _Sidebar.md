@@ -5,6 +5,7 @@
 **Docs**
 - [Android](Android)
 - [GitHub](GitHub)
+- [GitLFS](GitLFS)
 - [GitLab](GitLab)
 - [Lint](Lint)
 - [OAuthAppSetup](OAuthAppSetup)

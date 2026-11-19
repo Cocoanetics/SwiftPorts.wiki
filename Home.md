@@ -10,6 +10,7 @@ them in apps instead of shelling out**.
 **Docs**
 - [Android](Android) — SwiftPorts cross-compiles its SDK libraries for Android and runs their test suites on an x86_64 emulator, via skiptools/swift-android-action@v2 (Swift 6.3.2, NDK targeting API 28+).
 - [GitHub](GitHub) — Pure-Swift port of cli/cli (gh).
+- [GitLFS](GitLFS) — GitLFSKit is a pure-Swift port of git-lfs (≥ 3.x, Go), tracked in issue #184.
 - [GitLab](GitLab) — Pure-Swift port of gitlab-org/cli (glab).
 - [Lint](Lint) — SwiftLint config is .swiftlint.yml (copied from GitKit), pinned by .swiftlint-version.
 - [OAuthAppSetup](OAuthAppSetup) — gh auth login runs the OAuth device flow against GitHub.
